@@ -23,7 +23,7 @@ _▓█████╙`         ``ⁿ¬` `▀███████████�
      ████   ███▄▄▄▓   ██████████████████              
      █████  ██████   ╫▓██▓██████████████              GITHUB STATS_________________________________
      █████   ████   ┌╠╠▓▓██████████████               Memory........................... 691 commits
-_   ╓█████   `██   ,╣╬╬▓████████████████              Uptime..................... 2,283 days coding
+_   ╓█████   `██   ,╣╬╬▓████████████████              Uptime..................... 2,284 days coding
 ▒╓,:██████H       [█▓▓╣▓█████████████████╦            Packages...................... 13 repositories
    j██████         '"╙█▓███████████████████           Disk................... 268,638 lines of code
 ___________________________________________           
@@ -343,7 +343,7 @@ hello! i’m olivia, a junior at USC doing my dual bachelor’s in cs + master�
 
 ![Profile Views](https://komarev.com/ghpvc/?username=oleeveeuh&color=blueviolet&style=for-the-badge)
 
-<sub>Last updated: December 02, 2026 • Auto-updated daily via GitHub Actions</sub>
+<sub>Last updated: December 03, 2026 • Auto-updated daily via GitHub Actions</sub>
 
 <br><br>
 
