@@ -22,10 +22,10 @@ _▓█████╙`         ``ⁿ¬` `▀███████████�
     █████  █_         ,█████████████████                                 └─ Healthcare Analytics
      ████   ███▄▄▄▓   ██████████████████              
      █████  ██████   ╫▓██▓██████████████              GITHUB STATS_________________________________
-     █████   ████   ┌╠╠▓▓██████████████               Memory........................... 836 commits
-_   ╓█████   `██   ,╣╬╬▓████████████████              Uptime..................... 2,298 days coding
+     █████   ████   ┌╠╠▓▓██████████████               Memory........................... 839 commits
+_   ╓█████   `██   ,╣╬╬▓████████████████              Uptime..................... 2,299 days coding
 ▒╓,:██████H       [█▓▓╣▓█████████████████╦            Packages...................... 14 repositories
-   j██████         '"╙█▓███████████████████           Disk................... 372,548 lines of code
+   j██████         '"╙█▓███████████████████           Disk................... 372,567 lines of code
 ___________________________________________           
 ```
 
@@ -343,7 +343,7 @@ hello! i’m olivia, a junior at USC doing my dual bachelor’s in cs + master�
 
 ![Profile Views](https://komarev.com/ghpvc/?username=oleeveeuh&color=blueviolet&style=for-the-badge)
 
-<sub>Last updated: December 17, 2026 • Auto-updated daily via GitHub Actions</sub>
+<sub>Last updated: December 18, 2026 • Auto-updated daily via GitHub Actions</sub>
 
 <br><br>
 
