@@ -31,9 +31,13 @@ ___________________________________________
 
 ## hi, i'm olivia
 
-I build machine learning systems, then test where they break. My interest in data started with what it leaves out: my dad lived with Parkinson's for fourteen years, while his clinical record captured snapshots of a condition that changed by the hour. That gap still shapes my work: making imperfect data useful without hiding its uncertainty.
+My dad lived with Parkinson's for fourteen years. His symptoms could change by the hour, but his clinical record only captured the moments when someone was measuring. That gap first drew me to data science: what could we learn from those records, and what were we missing between visits?
 
-My [portfolio](https://oleeveeuh.github.io) has the polished version. This page is the workshop.
+That curiosity has followed me into forecasting and agentic AI. I've had a forecasting model lose its first-place finish after I fixed the backtest, and an AI agent's impressive score unravel when I checked who was grading it. Both made the projects more interesting.
+
+I like building things, but I tend to get absorbed in the questions behind the results: what information was available at prediction time? Who supplied the labels? What would make us trust this enough to use it?
+
+You can find my work below, or visit my [portfolio](https://oleeveeuh.github.io).
 
 **Currently fine-tuning on:** agentic AI evaluation, causal inference, and forecasting with revised ground truth.
 
