@@ -19,19 +19,14 @@ _▓█████╙`         ``ⁿ¬` `▀███████████�
  ███████_ ╓╓▄@xxx*x╔▄_     |▓██████████_         WPI: gene expression | BIOINFORMATICS 2026 (BIOSTEC)
   ███████╓ `Γ` ¬¬ `,╙`   _╔▓████████████         BioKind Analytics | Amazon externship
    ███████Ü `Dφ╗@▒╩H` ,_╓▄██████████████
-    █████  █_         ,█████████████████       KNOWN LIMITATIONS___________________________________________
-     ████   ███▄▄▄▓   ██████████████████         Asks how you split the data. Every time.
-     █████  ██████   ╫▓██▓██████████████         Checks model-graded scores against independent evidence.
-     █████   ████   ┌╠╠▓▓██████████████          Favorite results are sometimes the negative ones.
+    █████  █_         ,█████████████████       CONTACT_____________________________________________________
+     ████   ███▄▄▄▓   ██████████████████         email       oliau@usc.edu
+     █████  ██████   ╫▓██▓██████████████         linkedin    linkedin.com/in/olivialiau
+     █████   ████   ┌╠╠▓▓██████████████          portfolio   oleeveeuh.github.io
 _   ╓█████   `██   ,╣╬╬▓████████████████
-▒╓,:██████H       [█▓▓╣▓█████████████████╦     EVALUATION PROTOCOL_________________________________________
-   j██████         '"╙█▓███████████████████      Define "better" before looking at the results.
-___________________________________________      Predeclared gates. Held-out evaluation. Error analysis.
-
-                                               CONTACT_____________________________________________________
-                                                 email       oliau@usc.edu
-                                                 linkedin    linkedin.com/in/olivialiau
-                                                 portfolio   oleeveeuh.github.io
+▒╓,:██████H       [█▓▓╣▓█████████████████╦
+   j██████         '"╙█▓███████████████████
+___________________________________________
 ```
 
 ## hi, i'm olivia
