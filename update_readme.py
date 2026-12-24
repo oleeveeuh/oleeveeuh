@@ -59,15 +59,6 @@ CARD_SECTIONS = [
         "WPI: gene expression | BIOINFORMATICS 2026 (BIOSTEC)",
         "BioKind Analytics | Amazon externship",
     ]),
-    ("KNOWN LIMITATIONS", [
-        "Asks how you split the data. Every time.",
-        "Checks model-graded scores against independent evidence.",
-        "Favorite results are sometimes the negative ones.",
-    ]),
-    ("EVALUATION PROTOCOL", [
-        'Define "better" before looking at the results.',
-        "Predeclared gates. Held-out evaluation. Error analysis.",
-    ]),
     ("CONTACT", [
         "email       oliau@usc.edu",
         "linkedin    linkedin.com/in/olivialiau",
