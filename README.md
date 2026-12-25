@@ -45,7 +45,7 @@ You can find my work below, or visit my [portfolio](https://oleeveeuh.github.io)
 
 Choose a PDF for the role you're hiring for:
 
-[Agentic AI](resumes/Olivia_Liau_Agentic_AI.pdf?raw=true) · [Data Science](resumes/Olivia_Liau_Data_Science.pdf?raw=true) · [AI/ML Engineering](resumes/Olivia_Liau_AI_ML.pdf?raw=true)
+[Agentic AI](resumes/olivia_liau_agentic_ai_resume.pdf?raw=true) · [Data Science](resumes/olivia_liau_data_science_resume.pdf?raw=true) · [AI/ML Engineering](resumes/olivia_liau_ai_ml_engineering_resume.pdf?raw=true)
 
 ## selected work
 
