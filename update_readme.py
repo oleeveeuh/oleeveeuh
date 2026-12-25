@@ -42,7 +42,7 @@ ___________________________________________
 PROFILE = [
     ("Name", "OLIVIA LIAU"),
     ("Model type", "AI/ML engineer + data scientist"),
-    ("Base model", "USC B.S. Computer Science, 2026"),
+    ("Base model", "USC B.S. Computer Science, 2027"),
     ("Fine-tuning", "USC M.S. Applied Data Science"),
     ("", "Expected May 2027"),
     ("Deployment", "SF Bay Area | full-time from May 2027"),
@@ -88,10 +88,10 @@ Choose a PDF for the role you're hiring for:
 
 ## selected work
 
-- **[ReviewInsightAI](https://github.com/oleeveeuh/ReviewInsightAI)** — ReAct agent and LoRA-DPO tuning for review analytics; traced an inflated evaluation score to a model grading its own output.
-- **[retailPRED](https://github.com/oleeveeuh/retailPRED)** — Demand forecasting with point-in-time backtesting; correcting the evaluation changed which model won.
-- **[Prebreak](https://github.com/oleeveeuh/csci401-prebreak)** — Capstone for a startup client: agents propose research findings; deterministic validation decides what passes.
-- **[Gene expression → time of death](https://github.com/oleeveeuh/gr-WPI-UMASS-TOD-Prediction)** — Gene-expression modeling and leakage-free re-evaluation; BIOINFORMATICS 2026 (BIOSTEC).
+- **[ReviewInsightAI](https://github.com/oleeveeuh/ReviewInsightAI)** -- ReAct agent and LoRA-DPO tuning for review analytics; traced an inflated evaluation score to a model grading its own output.
+- **[retailPRED](https://github.com/oleeveeuh/retailPRED)** -- Demand forecasting with point-in-time backtesting; correcting the evaluation changed which model won.
+- **[Prebreak](https://github.com/oleeveeuh/csci401-prebreak)** -- Capstone for a startup client: agents propose research findings; deterministic validation decides what passes.
+- **[Gene expression → time of death](https://github.com/oleeveeuh/gr-WPI-UMASS-TOD-Prediction)** -- Gene-expression modeling and leakage-free re-evaluation; BIOINFORMATICS 2026 (BIOSTEC).
 
 [Email](mailto:oliau@usc.edu) · [LinkedIn](https://www.linkedin.com/in/olivialiau) · [Portfolio](https://oleeveeuh.github.io)
 """
